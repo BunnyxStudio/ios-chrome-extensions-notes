@@ -1,0 +1,289 @@
+{
+  "updated": "2026-12-06",
+  "environment": "iPadOS 26 & iOS 26+ (Apple WebKit)",
+  "testedWith": "Tweed Browser v1.0.9 (App Store ID 6757625213)",
+  "sourceDirectory": "https://tweedbrowser.com/extensions/",
+  "count": 28,
+  "entries": [
+    {
+      "id": "tampermonkey",
+      "name": "Tampermonkey (v5.5)",
+      "category": "scripts",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Verified on iPadOS 26 & iOS 26+. Turn on Allow User Scripts in Settings › Extensions and restrict to chosen domains.",
+      "url": "https://tweedbrowser.com/extensions/tampermonkey/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/tampermonkey.md"
+    },
+    {
+      "id": "violentmonkey",
+      "name": "Violentmonkey",
+      "category": "scripts",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Open-source user script manager with per-site domain permissions and automatic pause in Incognito tabs.",
+      "url": "https://tweedbrowser.com/extensions/violentmonkey/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/violentmonkey.md"
+    },
+    {
+      "id": "bitwarden",
+      "name": "Bitwarden Password Manager (v2026.10)",
+      "category": "passwords",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Sign in via the toolbar popup to autofill or copy logins with per-site access controls on iPad and iPhone.",
+      "url": "https://tweedbrowser.com/extensions/bitwarden/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/bitwarden.md"
+    },
+    {
+      "id": "proton-pass",
+      "name": "Proton Pass",
+      "category": "passwords",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Toolbar popup vault access for logins and hide-my-email aliases; pairs smoothly with iOS Autofill.",
+      "url": "https://tweedbrowser.com/extensions/proton-pass/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/proton-pass.md"
+    },
+    {
+      "id": "stylus",
+      "name": "Stylus",
+      "category": "reading",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Inject custom CSS themes, fonts, and layout overrides on specific websites without affecting other tabs.",
+      "url": "https://tweedbrowser.com/extensions/stylus/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/stylus.md"
+    },
+    {
+      "id": "refined-github",
+      "name": "Refined GitHub",
+      "category": "dev",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Streamlines GitHub PRs, whitespace diffs, and repository navigation on iPad with Magic Keyboard.",
+      "url": "https://tweedbrowser.com/extensions/refined-github/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/refined-github.md"
+    },
+    {
+      "id": "json-viewer",
+      "name": "JSON Viewer / JSON Formatter",
+      "category": "dev",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Formats raw API responses into collapsible, syntax-highlighted JSON trees directly inside mobile WebKit.",
+      "url": "https://tweedbrowser.com/extensions/json-viewer/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/json-viewer.md"
+    },
+    {
+      "id": "rsshub-radar",
+      "name": "RSSHub Radar",
+      "category": "reading",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Detects RSS, Atom, and RSSHub feeds on the active page in one tap from the extensions toolbar.",
+      "url": "https://tweedbrowser.com/extensions/rsshub-radar/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/rsshub-radar.md"
+    },
+    {
+      "id": "sponsorblock",
+      "name": "SponsorBlock for YouTube",
+      "category": "reading",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Skips sponsored segments and intros when watching YouTube on the web in desktop or tablet layout.",
+      "url": "https://tweedbrowser.com/extensions/sponsorblock/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/sponsorblock.md"
+    },
+    {
+      "id": "return-youtube-dislike",
+      "name": "Return YouTube Dislike",
+      "category": "reading",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Restores community dislike counts on YouTube web pages when restricted to youtube.com.",
+      "url": "https://tweedbrowser.com/extensions/return-youtube-dislike/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/return-youtube-dislike.md"
+    },
+    {
+      "id": "singlefile",
+      "name": "SingleFile",
+      "category": "reading",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Packages an entire web page with styles and images into one self-contained HTML file saved to Files.",
+      "url": "https://tweedbrowser.com/extensions/singlefile/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/singlefile.md"
+    },
+    {
+      "id": "wappalyzer",
+      "name": "Wappalyzer",
+      "category": "dev",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Inspects frontend frameworks, analytics, and CMS layers on any site directly from the toolbar popup.",
+      "url": "https://tweedbrowser.com/extensions/wappalyzer/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/wappalyzer.md"
+    },
+    {
+      "id": "readwise-hypothesis",
+      "name": "Readwise Highlighter / Hypothesis",
+      "category": "reading",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Web annotation and article clipping workflows run inside Tweed tabs alongside Split View note-taking.",
+      "url": "https://tweedbrowser.com/extensions/readwise-hypothesis/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/readwise-hypothesis.md"
+    },
+    {
+      "id": "ublock-origin",
+      "name": "uBlock Origin / uBlock Origin Lite",
+      "category": "adblock",
+      "status": "builtin",
+      "verdict": "Built in free",
+      "notes": "No extension slot needed. Tweed blocks ads and cross-site trackers natively on device using EasyList rules—free and lighter on battery.",
+      "url": "https://tweedbrowser.com/extensions/ublock-origin/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/ublock-origin.md"
+    },
+    {
+      "id": "adguard-adblock",
+      "name": "AdGuard / AdBlock Plus",
+      "category": "adblock",
+      "status": "builtin",
+      "verdict": "Built in free",
+      "notes": "Built-in on-device content blocking handles banners and tracking scripts out of the box with zero cloud telemetry.",
+      "url": "https://tweedbrowser.com/extensions/adguard-adblock/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/adguard-adblock.md"
+    },
+    {
+      "id": "consent-o-matic",
+      "name": "Consent-O-Matic / Cookie Notice Blockers",
+      "category": "adblock",
+      "status": "builtin",
+      "verdict": "Built in free",
+      "notes": "Common cookie and consent pop-ups are hidden natively by Tweed’s on-device content blocker without an extra plugin.",
+      "url": "https://tweedbrowser.com/extensions/consent-o-matic/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/consent-o-matic.md"
+    },
+    {
+      "id": "privacy-badger",
+      "name": "Privacy Badger",
+      "category": "adblock",
+      "status": "builtin",
+      "verdict": "Built in free",
+      "notes": "Cross-site tracker blocking and isolated Face ID Incognito Spaces are built directly into Tweed at no cost.",
+      "url": "https://tweedbrowser.com/extensions/privacy-badger/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/privacy-badger.md"
+    },
+    {
+      "id": "immersive-translate",
+      "name": "Immersive Translate (Bilingual Translation)",
+      "category": "reading",
+      "status": "builtin",
+      "verdict": "Built in free",
+      "notes": "Tweed includes native 24-language side-by-side bilingual translation powered by on-device Apple Translation—free with zero API keys.",
+      "url": "https://tweedbrowser.com/extensions/immersive-translate/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/immersive-translate.md"
+    },
+    {
+      "id": "dark-reader",
+      "name": "Dark Reader",
+      "category": "reading",
+      "status": "builtin",
+      "verdict": "Built in free",
+      "notes": "Tweed’s built-in Dark Mode Enhanced dims stubborn bright-white sites comfortably at night without running heavy per-page JS.",
+      "url": "https://tweedbrowser.com/extensions/dark-reader/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/dark-reader.md"
+    },
+    {
+      "id": "google-pip",
+      "name": "Picture-in-Picture Extension",
+      "category": "reading",
+      "status": "builtin",
+      "verdict": "Built in free",
+      "notes": "Switch from a playing video tab to your notes or another site and Tweed floats the player into PiP automatically.",
+      "url": "https://tweedbrowser.com/extensions/google-pip/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/google-pip.md"
+    },
+    {
+      "id": "mercury-reader",
+      "name": "Mercury / Postlight Reader",
+      "category": "reading",
+      "status": "builtin",
+      "verdict": "Built in free",
+      "notes": "Clutter-free Reader view with customizable typography and themes is built right into the address bar, free forever.",
+      "url": "https://tweedbrowser.com/extensions/mercury-reader/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/mercury-reader.md"
+    },
+    {
+      "id": "image-downloader",
+      "name": "Image Downloader / Media Saver",
+      "category": "reading",
+      "status": "builtin",
+      "verdict": "Built in free",
+      "notes": "Tweed’s built-in Media Collector gathers every image and video on the current page in one tap—no scraper extension needed.",
+      "url": "https://tweedbrowser.com/extensions/image-downloader/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/image-downloader.md"
+    },
+    {
+      "id": "icloud-passwords",
+      "name": "iCloud Passwords & Apple Passkeys",
+      "category": "passwords",
+      "status": "system",
+      "verdict": "iOS / WebKit",
+      "notes": "Works automatically across every Tweed tab through native iOS and iPadOS system Autofill—no Chrome extension needed.",
+      "url": "https://tweedbrowser.com/extensions/icloud-passwords/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/icloud-passwords.md"
+    },
+    {
+      "id": "1password",
+      "name": "1Password (Desktop Chrome Extension)",
+      "category": "passwords",
+      "status": "system",
+      "verdict": "iOS / WebKit",
+      "notes": "The desktop Chrome plugin relies on a Mac/PC companion bridge; enable 1Password in iOS Settings › Autofill & Passwords to fill seamlessly in Tweed.",
+      "url": "https://tweedbrowser.com/extensions/1password/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/1password.md"
+    },
+    {
+      "id": "keepassium-strongbox",
+      "name": "KeePassXC / KeePassium / Strongbox",
+      "category": "passwords",
+      "status": "system",
+      "verdict": "iOS / WebKit",
+      "notes": "KeePassXC-Browser requires desktop native messaging; on iOS, KeePassium or Strongbox fill KDBX vaults directly via Apple Autofill.",
+      "url": "https://tweedbrowser.com/extensions/keepassium-strongbox/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/keepassium-strongbox.md"
+    },
+    {
+      "id": "react-vue-devtools",
+      "name": "React / Vue / Redux DevTools",
+      "category": "dev",
+      "status": "system",
+      "verdict": "iOS / WebKit",
+      "notes": "Requires desktop Chromium DevTools protocol panels, which Apple WebKit does not expose to mobile browser extensions.",
+      "url": "https://tweedbrowser.com/extensions/react-vue-devtools/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/react-vue-devtools.md"
+    },
+    {
+      "id": "chrome-profile-sync",
+      "name": "Google Chrome Account Sync Add-ons",
+      "category": "dev",
+      "status": "system",
+      "verdict": "iOS / WebKit",
+      "notes": "Extensions tied to chrome.identity desktop profile tokens cannot run on iOS; Tweed syncs bookmarks, tabs, and Spaces via Apple iCloud.",
+      "url": "https://tweedbrowser.com/extensions/chrome-profile-sync/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/chrome-profile-sync.md"
+    },
+    {
+      "id": "native-messaging",
+      "name": "Desktop Companion / Native Messaging Add-ons",
+      "category": "dev",
+      "status": "system",
+      "verdict": "iOS / WebKit",
+      "notes": "iOS app sandboxing blocks extensions that communicate with local macOS/Windows binaries; pure web-API Manifest V3 extensions work best.",
+      "url": "https://tweedbrowser.com/extensions/native-messaging/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/native-messaging.md"
+    }
+  ]
+}
