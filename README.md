@@ -1,13 +1,13 @@
 # Chrome Extensions & Sidebar Browsers on iPadOS & iOS: Engineering Notes
 
-Technical notes, compatibility measurements, and WebKit sandbox tradeoffs from building [Tweed Browser](https://tweedbrowser.com/) (`v1.0.9`, App Store ID `6757625213`), a native vertical-sidebar WebKit browser for iPadOS 26 and iOS 26+.
+Technical notes, compatibility measurements, and WebKit sandbox tradeoffs from building [Tweed Browser](https://tweedbrowser.com/) (`v1.0.13`, App Store ID `6757625213`), a native vertical-sidebar WebKit browser for iPadOS 26 and iOS 26+.
 
 Most discussions about running Chrome extensions or desktop sidebar workflows on an iPad or iPhone stop at "Apple requires WebKit, so desktop add-ons cannot work." In practice, pure web-API Manifest V3 extensions—including user script managers like Tampermonkey `v5.5`, password vault popups like Bitwarden `v2026.10`, SponsorBlock, Stylus, and Refined GitHub—run reliably on iOS 26+ when paired with a WebKit-compatible extension layer and explicit per-domain permissions. Meanwhile, everyday desktop utilities (ad blocking, cookie pop-up hiding, side-by-side bilingual translation, forced dark mode, and automatic Picture in Picture) perform much better and draw less battery when implemented natively on device instead of injecting heavy JavaScript into every page.
 
 These notes document what actually works on real iPadOS 26 and iOS 26+ hardware, where Apple's sandbox draws hard lines, and how 11 iPad and iPhone browsers compare.
 
-- Interactive searchable matrix: [tweedbrowser.com/extensions/](https://tweedbrowser.com/extensions/)
-- 11-browser comparison hub: [tweedbrowser.com/compare/](https://tweedbrowser.com/compare/)
+- Interactive searchable matrix & desktop stack calculator: [tweedbrowser.com/extensions/](https://tweedbrowser.com/extensions/)
+- 11-browser comparison hub & interactive fit matcher: [tweedbrowser.com/compare/](https://tweedbrowser.com/compare/)
 - Machine-readable JSON dataset: [`data/extension-compatibility-ios26.json`](./data/extension-compatibility-ios26.json)
 - LLM / agent documentation: [`llms.txt`](https://tweedbrowser.com/llms.txt) · [`llms-full.txt`](https://tweedbrowser.com/llms-full.txt)
 
@@ -19,7 +19,7 @@ These notes document what actually works on real iPadOS 26 and iOS 26+ hardware,
 
 ## 28 Tested Chrome Extensions & Native Replacements (iPadOS 26 & iOS 26+)
 
-Every entry below was tested on real iPadOS 26 and iOS 26+ devices with Tweed `1.0.9` (checked December 6, 2026). Entries fall into three honest buckets:
+Every entry below was tested on real iPadOS 26 and iOS 26+ devices with Tweed `1.0.13` (checked December 14, 2026). Entries fall into three honest buckets:
 
 - **`Chrome Store` (13 entries)**: Pure web-API Manifest V3 extensions installed directly in-app with no Mac, Xcode, or IPA sideloading.
 - **`Built in free` (9 entries)**: Common desktop plugins replaced by native on-device WebKit features (zero extension slot used, lower battery drain).
@@ -27,7 +27,7 @@ Every entry below was tested on real iPadOS 26 and iOS 26+ devices with Tweed `1
 
 | Extension or workflow | Verdict | iPadOS 26 & iOS 26+ notes |
 | --- | --- | --- |
-| [Tampermonkey (v5.5)](https://tweedbrowser.com/extensions/tampermonkey/) | `Chrome Store` | Verified on iPadOS 26 & iOS 26+. Turn on Allow User Scripts in Settings › Extensions and restrict to chosen domains. |
+| [Tampermonkey (v5.5)](https://tweedbrowser.com/tampermonkey-ios/) | `Chrome Store` | Verified on iPadOS 26 & iOS 26+. Turn on Allow User Scripts in Settings › Extensions and restrict to chosen domains. |
 | [Violentmonkey](https://tweedbrowser.com/extensions/violentmonkey/) | `Chrome Store` | Open-source user script manager with per-site domain permissions and automatic pause in Incognito tabs. |
 | [Bitwarden Password Manager (v2026.10)](https://tweedbrowser.com/extensions/bitwarden/) | `Chrome Store` | Sign in via the toolbar popup to autofill or copy logins with per-site access controls on iPad and iPhone. |
 | [Proton Pass](https://tweedbrowser.com/extensions/proton-pass/) | `Chrome Store` | Toolbar popup vault access for logins and hide-my-email aliases; pairs smoothly with iOS Autofill. |
@@ -48,7 +48,7 @@ Every entry below was tested on real iPadOS 26 and iOS 26+ devices with Tweed `1
 | [Dark Reader](https://tweedbrowser.com/extensions/dark-reader/) | `Built in free` | Tweed’s built-in Dark Mode Enhanced dims stubborn bright-white sites comfortably at night without running heavy per-page JS. |
 | [Picture-in-Picture Extension](https://tweedbrowser.com/extensions/google-pip/) | `Built in free` | Switch from a playing video tab to your notes or another site and Tweed floats the player into PiP automatically. |
 | [Mercury / Postlight Reader](https://tweedbrowser.com/extensions/mercury-reader/) | `Built in free` | Clutter-free Reader view with customizable typography and themes is built right into the address bar, free forever. |
-| [Image Downloader / Media Saver](https://tweedbrowser.com/extensions/image-downloader/) | `Built in free` | Tweed’s built-in Media Collector gathers every image and video on the current page in one tap—no scraper extension needed. |
+| [Image Downloader / Media Saver](https://tweedbrowser.com/save-webpage-images-iphone/) | `Built in free` | Tweed’s built-in [Media Collector](https://tweedbrowser.com/save-webpage-images-iphone/) gathers every image and video on the current page in one tap (or run Chrome Image Downloader). |
 | [iCloud Passwords & Apple Passkeys](https://tweedbrowser.com/extensions/icloud-passwords/) | `iOS / WebKit` | Works automatically across every Tweed tab through native iOS and iPadOS system Autofill—no Chrome extension needed. |
 | [1Password (Desktop Chrome Extension)](https://tweedbrowser.com/extensions/1password/) | `iOS / WebKit` | The desktop Chrome plugin relies on a Mac/PC companion bridge; enable 1Password in iOS Settings › Autofill & Passwords to fill seamlessly in Tweed. |
 | [KeePassXC / KeePassium / Strongbox](https://tweedbrowser.com/extensions/keepassium-strongbox/) | `iOS / WebKit` | KeePassXC-Browser requires desktop native messaging; on iOS, KeePassium or Strongbox fill KDBX vaults directly via Apple Autofill. |
@@ -79,7 +79,7 @@ No single browser wins every workflow on iPad and iPhone:
 - **Stay on Safari** if you open 3–5 casual tabs, depend heavily on macOS/iPadOS Handoff, and only use Safari App Store extensions.
 - **Use Orion** if your daily desktop browser is macOS Orion and you want live Mac-to-iPhone tab sync or experimental Firefox add-ons.
 - **Use Chrome, Firefox, Brave, or Vivaldi** if real-time history and open-tab sync with Windows, Linux, or Android is your top requirement.
-- **Use [Tweed Browser](https://tweedbrowser.com/)** when you manage 15–30+ tabs on iPad or iPhone, want an [Arc](https://tweedbrowser.com/arc-alternative-ipad/) / [Zen](https://tweedbrowser.com/zen-browser-ios/) / [Dia](https://tweedbrowser.com/dia-browser-ios/)-style vertical sidebar with color-tinted Spaces, need [single-window Split View](https://tweedbrowser.com/split-screen-browser-ipad/), want [Tampermonkey without IPA sideloading](https://tweedbrowser.com/tampermonkey-ios/), or want free native [ad blocking](https://tweedbrowser.com/adblock-browser-ios/), [24-language bilingual translation](https://tweedbrowser.com/bilingual-translation-browser-ios/), [Dark Mode Enhanced](https://tweedbrowser.com/dark-mode-browser-ios/), and [automatic YouTube PiP](https://tweedbrowser.com/youtube-pip-browser-ios/).
+- **Use [Tweed Browser](https://tweedbrowser.com/)** when you manage 15–30+ tabs on iPad or iPhone, want an [Arc](https://tweedbrowser.com/arc-alternative-ipad/) / [Zen](https://tweedbrowser.com/zen-browser-ios/) / [Dia](https://tweedbrowser.com/dia-browser-ios/)-style vertical sidebar with color-tinted Spaces, need [single-window Split View](https://tweedbrowser.com/split-screen-browser-ipad/), want [Tampermonkey without IPA sideloading](https://tweedbrowser.com/tampermonkey-ios/), need to [batch-save all images from a webpage on iPhone](https://tweedbrowser.com/save-webpage-images-iphone/), or want free native [ad blocking](https://tweedbrowser.com/adblock-browser-ios/), [24-language bilingual translation](https://tweedbrowser.com/bilingual-translation-browser-ios/), [Dark Mode Enhanced](https://tweedbrowser.com/dark-mode-browser-ios/), and [automatic YouTube PiP](https://tweedbrowser.com/youtube-pip-browser-ios/).
 
 ## License
 

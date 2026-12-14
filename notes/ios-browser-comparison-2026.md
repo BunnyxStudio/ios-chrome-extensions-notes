@@ -10,7 +10,8 @@ Every third-party browser distributed on the global Apple App Store renders page
 
 ## Deep-dive comparison pages
 
-- [Full 11-browser comparison hub](https://tweedbrowser.com/compare/)
+- [Full 11-browser comparison hub & interactive fit matcher](https://tweedbrowser.com/compare/)
+- [Save all images from a webpage on iPhone & iPad (Media Collector guide)](https://tweedbrowser.com/save-webpage-images-iphone/)
 - [Tweed vs Safari (6-browser roundup)](https://tweedbrowser.com/safari-alternative-ipad/)
 - [Switching from Arc Browser on iPad & iPhone](https://tweedbrowser.com/arc-alternative-ipad/)
 - [Zen Browser iOS alternative (no official Zen iOS app)](https://tweedbrowser.com/zen-browser-ios/)

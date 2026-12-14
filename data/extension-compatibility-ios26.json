@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-14",
   "environment": "iPadOS 26 & iOS 26+ (Apple WebKit)",
-  "testedWith": "Tweed Browser v1.0.9 (App Store ID 6757625213)",
+  "testedWith": "Tweed Browser v1.0.13 (App Store ID 6757625213)",
   "sourceDirectory": "https://tweedbrowser.com/extensions/",
   "count": 28,
   "entries": [
@@ -12,8 +12,8 @@
       "status": "compatible",
       "verdict": "Chrome Store",
       "notes": "Verified on iPadOS 26 & iOS 26+. Turn on Allow User Scripts in Settings › Extensions and restrict to chosen domains.",
-      "url": "https://tweedbrowser.com/extensions/tampermonkey/",
-      "markdownUrl": "https://tweedbrowser.com/extensions/tampermonkey.md"
+      "url": "https://tweedbrowser.com/tampermonkey-ios/",
+      "markdownUrl": "https://tweedbrowser.com/tampermonkey-ios.md"
     },
     {
       "id": "violentmonkey",
@@ -221,9 +221,10 @@
       "category": "reading",
       "status": "builtin",
       "verdict": "Built in free",
-      "notes": "Tweed’s built-in Media Collector gathers every image and video on the current page in one tap—no scraper extension needed.",
+      "notes": "Tweed’s built-in Media Collector gathers every image and video on the current page in one tap—see the iPhone & iPad guide at /save-webpage-images-iphone/ (or run Chrome Image Downloader).",
       "url": "https://tweedbrowser.com/extensions/image-downloader/",
-      "markdownUrl": "https://tweedbrowser.com/extensions/image-downloader.md"
+      "markdownUrl": "https://tweedbrowser.com/extensions/image-downloader.md",
+      "guideUrl": "https://tweedbrowser.com/save-webpage-images-iphone/"
     },
     {
       "id": "icloud-passwords",

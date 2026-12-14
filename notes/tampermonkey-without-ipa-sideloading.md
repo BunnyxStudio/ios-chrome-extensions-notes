@@ -10,7 +10,7 @@ Full guide on the web: [tweedbrowser.com/tampermonkey-ios/](https://tweedbrowser
 
 ## How native WebKit Manifest V3 user scripts work on iOS 26+
 
-Inside [Tweed Browser](https://tweedbrowser.com/) (`v1.0.9`, verified with Tampermonkey `v5.5` and Violentmonkey on iPadOS 26 and iOS 26+):
+Inside [Tweed Browser](https://tweedbrowser.com/) (`v1.0.13`, verified with Tampermonkey `v5.5` and Violentmonkey on iPadOS 26 and iOS 26+):
 
 1. Open **Settings › Extensions › Add Extension** directly inside Tweed (standard App Store install, no Mac or IPA file).
 2. Add **Tampermonkey** (or **Violentmonkey**) after inspecting its requested permissions.
