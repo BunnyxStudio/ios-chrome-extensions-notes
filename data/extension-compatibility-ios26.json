@@ -1,9 +1,10 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-18",
   "environment": "iPadOS 26 & iOS 26+ (Apple WebKit)",
-  "testedWith": "Tweed Browser v1.0.13 (App Store ID 6757625213)",
+  "testedWith": "Tweed Browser v1.0.15 (App Store ID 6757625213)",
   "sourceDirectory": "https://tweedbrowser.com/extensions/",
-  "count": 28,
+  "liveDatasetJson": "https://tweedbrowser.com/data/webkit-extensions.json",
+  "count": 36,
   "entries": [
     {
       "id": "tampermonkey",
@@ -21,7 +22,7 @@
       "category": "scripts",
       "status": "compatible",
       "verdict": "Chrome Store",
-      "notes": "Open-source user script manager with per-site domain permissions and automatic pause in Incognito tabs.",
+      "notes": "Open-source user script manager for Greasy Fork scripts with per-site domain permissions and automatic pause in Incognito tabs on iOS and iPadOS.",
       "url": "https://tweedbrowser.com/extensions/violentmonkey/",
       "markdownUrl": "https://tweedbrowser.com/extensions/violentmonkey.md"
     },
@@ -136,6 +137,86 @@
       "markdownUrl": "https://tweedbrowser.com/extensions/readwise-hypothesis.md"
     },
     {
+      "id": "yomitan",
+      "name": "Yomitan (Popup Dictionary)",
+      "category": "reading",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Instant hover and tap dictionary lookups with local offline dictionaries inside mobile WebKit tabs on iPad and iPhone.",
+      "url": "https://tweedbrowser.com/extensions/yomitan/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/yomitan.md"
+    },
+    {
+      "id": "ublacklist",
+      "name": "uBlacklist",
+      "category": "reading",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Hides unwanted content farms and spam domains directly from Google Search result pages via per-domain permissions.",
+      "url": "https://tweedbrowser.com/extensions/ublacklist/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/ublacklist.md"
+    },
+    {
+      "id": "vimium",
+      "name": "Vimium",
+      "category": "reading",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Turns an iPad with Magic Keyboard into a keyboard-first browser with link hints, smooth scrolling, and Vim keybindings.",
+      "url": "https://tweedbrowser.com/extensions/vimium/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/vimium.md"
+    },
+    {
+      "id": "enhancer-for-youtube",
+      "name": "Enhancer for YouTube",
+      "category": "reading",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Adds granular playback speed rules, theater sizing, and clean player controls on youtube.com while paired with Tweed's native PiP.",
+      "url": "https://tweedbrowser.com/extensions/enhancer-for-youtube/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/enhancer-for-youtube.md"
+    },
+    {
+      "id": "raindrop-io",
+      "name": "Raindrop.io",
+      "category": "reading",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Saves links, tags, and highlighted passages straight to your cross-platform Raindrop collections from the toolbar popup.",
+      "url": "https://tweedbrowser.com/extensions/raindrop-io/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/raindrop-io.md"
+    },
+    {
+      "id": "languagetool",
+      "name": "LanguageTool",
+      "category": "reading",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Checks grammar, clarity, and spelling inside web editors and email compose boxes across English, Japanese, and European languages.",
+      "url": "https://tweedbrowser.com/extensions/languagetool/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/languagetool.md"
+    },
+    {
+      "id": "octotree",
+      "name": "Octotree — GitHub code tree",
+      "category": "dev",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Adds a collapsible IDE-style file tree on github.com repositories—handy on iPadOS horizontal Split View.",
+      "url": "https://tweedbrowser.com/extensions/octotree/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/octotree.md"
+    },
+    {
+      "id": "wayback-machine",
+      "name": "Wayback Machine",
+      "category": "reading",
+      "status": "compatible",
+      "verdict": "Chrome Store",
+      "notes": "Checks Internet Archive snapshots for broken 404 URLs and archives live reference pages in one tap.",
+      "url": "https://tweedbrowser.com/extensions/wayback-machine/",
+      "markdownUrl": "https://tweedbrowser.com/extensions/wayback-machine.md"
+    },
+    {
       "id": "ublock-origin",
       "name": "uBlock Origin / uBlock Origin Lite",
       "category": "adblock",
@@ -221,10 +302,9 @@
       "category": "reading",
       "status": "builtin",
       "verdict": "Built in free",
-      "notes": "Tweed’s built-in Media Collector gathers every image and video on the current page in one tap—see the iPhone & iPad guide at /save-webpage-images-iphone/ (or run Chrome Image Downloader).",
+      "notes": "Tweed’s built-in Media Collector gathers every image and video on the current page in one tap—no scraper extension needed.",
       "url": "https://tweedbrowser.com/extensions/image-downloader/",
-      "markdownUrl": "https://tweedbrowser.com/extensions/image-downloader.md",
-      "guideUrl": "https://tweedbrowser.com/save-webpage-images-iphone/"
+      "markdownUrl": "https://tweedbrowser.com/extensions/image-downloader.md"
     },
     {
       "id": "icloud-passwords",
